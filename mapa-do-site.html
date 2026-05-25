@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Mapa do Site - JB Barber</title>
+  <!-- trabalho de html, mapa do site -->
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 14px;
+      background-color: #ffffff;
+      color: #000000;
+      margin: 40px;
+      line-height: 1.6;
+    }
+
+    .capa {
+      text-align: center;
+      margin-bottom: 40px;
+      border: 2px solid #000;
+      padding: 25px;
+    }
+
+    .capa h1 {
+      font-size: 22px;
+      margin: 15px 0;
+      text-transform: uppercase;
+    }
+
+    .capa h2 {
+      font-size: 18px;
+      font-weight: normal;
+    }
+
+    h3 {
+      font-size: 16px;
+      margin-top: 30px;
+      margin-bottom: 10px;
+      text-decoration: underline;
+    }
+
+    p {
+      margin-bottom: 12px;
+      text-align: justify;
+    }
+
+    /* diagrama simples feito com caixas */
+    .mapa {
+      border: 1px solid #000;
+      padding: 20px;
+      margin: 20px 0;
+      background-color: #f9f9f9;
+    }
+
+    .caixa-principal {
+      border: 2px solid #000;
+      background-color: #dddddd;
+      text-align: center;
+      padding: 10px;
+      font-weight: bold;
+      width: 280px;
+      margin: 0 auto 15px auto;
+    }
+
+    .seta {
+      text-align: center;
+      font-size: 18px;
+      margin: 5px 0;
+    }
+
+    .nivel {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .caixa {
+      border: 1px solid #000;
+      background-color: #ffffff;
+      padding: 8px 12px;
+      text-align: center;
+      min-width: 120px;
+      font-size: 13px;
+    }
+
+    .caixa-externa {
+      background-color: #ffffcc;
+    }
+
+    .lista-dentro {
+      border: 1px dashed #666;
+      padding: 10px 15px;
+      margin: 15px auto;
+      max-width: 500px;
+      background-color: #fff;
+    }
+
+    .lista-dentro ul {
+      margin-left: 20px;
+    }
+
+    .lista-dentro li {
+      margin-bottom: 4px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      margin-bottom: 30px;
+    }
+
+    table, th, td {
+      border: 1px solid #000;
+    }
+
+    th {
+      background-color: #cccccc;
+      padding: 8px;
+      text-align: center;
+    }
+
+    td {
+      padding: 8px;
+    }
+
+    .obs {
+      font-size: 12px;
+      font-style: italic;
+      margin-top: 25px;
+    }
+
+    .rodape-trabalho {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="capa">
+    <h1>Mapa do Site</h1>
+    <h2>Site da Barbearia JB Barber</h2>
+  </div>
+
+  <h3>1. O que é o Mapa do Site?</h3>
+  <p>
+    O mapa do site é um desenho (organograma) que mostra como o site está dividido.
+    Ele serve pra gente ver quais são as páginas, as seções e para onde cada link leva
+    quando a pessoa clica. Assim fica mais fácil entender a estrutura antes de navegar.
+  </p>
+
+  <h3>2. Sobre o site desenvolvido</h3>
+  <p>
+    O site da JB Barber foi feito em HTML e CSS. Ele tem só uma página principal
+    chamada <b>index.html</b>, mas essa página é dividida em partes (seções) que o
+    menu leva quando clica. Também tem botões que abrem outros sites, tipo o
+    agendamento no EiBarber e o WhatsApp.
+  </p>
+
+  <h3>3. Estrutura do site (diagrama)</h3>
+
+  <div class="mapa">
+
+    <div class="caixa-principal">
+      PÁGINA INICIAL<br>
+      <small>arquivo: index.html</small>
+    </div>
+
+    <div class="seta">↓</div>
+
+    <p style="text-align:center; margin-bottom:10px;"><b>Seções dentro da página:</b></p>
+
+    <div class="nivel">
+      <div class="caixa">Menu / Cabeçalho</div>
+      <div class="caixa">Início<br><small>#inicio</small></div>
+      <div class="caixa">Serviços<br><small>#servicos</small></div>
+      <div class="caixa">Instagram</div>
+      <div class="caixa">Contato<br><small>#contato</small></div>
+      <div class="caixa">Rodapé</div>
+    </div>
+
+    <div class="lista-dentro">
+      <p><b>Detalhes de cada parte:</b></p>
+      <ul>
+        <li><b>Menu</b> - logo, links Início, Serviços, Contato e botão Agendar</li>
+        <li><b>Início</b> - nome da barbearia, local (SP ZL), preços e botões</li>
+        <li><b>Serviços</b> - Corte R$45, Barba R$20, Sobrancelha R$15 + agendamento</li>
+        <li><b>Instagram</b> - botão que leva pro perfil @jb.barber0</li>
+        <li><b>Contato</b> - links das redes sociais (Insta, Linktree, Telegram, Zap)</li>
+        <li><b>Rodapé</b> - nome do site e link pra voltar pro topo</li>
+      </ul>
+    </div>
+
+    <div class="seta">↓</div>
+
+    <p style="text-align:center; margin-bottom:10px;"><b>Links que saem do site (páginas externas):</b></p>
+
+    <div class="nivel">
+      <div class="caixa caixa-externa">EiBarber<br><small>agendamento</small></div>
+      <div class="caixa caixa-externa">Instagram<br><small>@jb.barber0</small></div>
+      <div class="caixa caixa-externa">Linktree<br><small>jb.barber</small></div>
+      <div class="caixa caixa-externa">WhatsApp<br><small>fale conosco</small></div>
+      <div class="caixa caixa-externa">Telegram<br><small>@JBbarbeiro</small></div>
+    </div>
+
+  </div>
+
+  <h3>4. Tabela com as páginas e seções</h3>
+
+  <table>
+    <tr>
+      <th>Nº</th>
+      <th>Nome</th>
+      <th>Arquivo / Link</th>
+      <th>O que tem lá</th>
+    </tr>
+    <tr>
+      <td align="center">1</td>
+      <td>Página Inicial</td>
+      <td>index.html</td>
+      <td>Todo o site da barbearia</td>
+    </tr>
+    <tr>
+      <td align="center">2</td>
+      <td>Seção Início</td>
+      <td>#inicio</td>
+      <td>Apresentação e botões principais</td>
+    </tr>
+    <tr>
+      <td align="center">3</td>
+      <td>Seção Serviços</td>
+      <td>#servicos</td>
+      <td>Preços dos cortes e agendamento</td>
+    </tr>
+    <tr>
+      <td align="center">4</td>
+      <td>Seção Instagram</td>
+      <td>parte da index</td>
+      <td>Link pro instagram ver fotos</td>
+    </tr>
+    <tr>
+      <td align="center">5</td>
+      <td>Seção Contato</td>
+      <td>#contato</td>
+      <td>Redes sociais e whatsapp</td>
+    </tr>
+    <tr>
+      <td align="center">6</td>
+      <td>Agendamento (externo)</td>
+      <td>eibarber.com.br</td>
+      <td>Site pra marcar horario</td>
+    </tr>
+    <tr>
+      <td align="center">7</td>
+      <td>Mapa do Site</td>
+      <td>mapa-do-site.html</td>
+      <td>Este documento aqui</td>
+    </tr>
+  </table>
+
+  <h3>5. Observações</h3>
+  <p>
+    Como o site tem apenas uma página html, o mapa mostra as <b>seções</b> e não
+    várias páginas diferentes. Os links do menu usam # (hashtag) pra rolar a tela
+    até a parte certa. Já os botões de agendar e whatsapp abrem outro site ou app.
+  </p>
+
+  <p class="obs">
+    * Mapa do site elaborado para entrega do trabalho prático de HTML.
+  </p>
+
+  <div class="rodape-trabalho">
+    JB Barber - Elevando Autoestima
+  </div>
+
+</body>
+</html>

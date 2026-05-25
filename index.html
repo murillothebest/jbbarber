@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JB Barber - Barbearia em São Paulo. Corte, barba e sobrancelha com agendamento online.">
+  <title>JB Barber | Elevando Autoestima</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- fundo com gradiente suave -->
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#topo" class="logo">
+        <img src="images/icone barber.jpg" alt="JB Barber" class="logo__img">
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+        <a href="https://eibarber.com.br/" class="nav__cta" target="_blank" rel="noopener noreferrer">Agendar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- hero -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg"></div>
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="pill">São Paulo · Zona Leste</span>
+          <h1>Elevando <em>Autoestima</em></h1>
+          <div class="hero__actions">
+            <a href="https://eibarber.com.br/" class="btn btn--gold" target="_blank" rel="noopener noreferrer">
+              Agendar horário
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="https://wa.me/message/AIS3YHUNLGE2I1" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">
+              Fale conosco
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__value">R$ 45</span>
+            <span class="stat__label">Corte</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value">R$ 20</span>
+            <span class="stat__label">Barba</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value">R$ 15</span>
+            <span class="stat__label">Sobrancelha</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- serviços -->
+    <section class="services" id="servicos">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-head__eyebrow">O que fazemos</span>
+          <h2>Serviços</h2>
+          <p>Corte somente com horário marcado. Demais serviços sob consulta no agendamento.</p>
+        </header>
+
+        <div class="services__grid">
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="service-card__num">01</span>
+              <svg class="service-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l3 3-3 3 3 3-3 3 3 3M18 3l-3 3 3 3-3 3 3 3-3 3"/></svg>
+            </div>
+            <h3>Corte</h3>
+            <p>Fade, social, degradê ou o estilo que você quiser. Acabamento limpo e alinhado.</p>
+            <div class="service-card__footer">
+              <strong>R$ 45</strong>
+              <span class="tag">Agendamento</span>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="service-card__num">02</span>
+              <svg class="service-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14l4-4 4 4 4-6 4 6"/></svg>
+            </div>
+            <h3>Barba</h3>
+            <p>Navalha ou máquina, contorno definido e pele tratada no processo.</p>
+            <div class="service-card__footer">
+              <strong>R$ 20</strong>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="service-card__num">03</span>
+              <svg class="service-card__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+            </div>
+            <h3>Sobrancelha</h3>
+            <p>Design discreto que valoriza o olhar sem exagerar no traço.</p>
+            <div class="service-card__footer">
+              <strong>R$ 15</strong>
+            </div>
+          </article>
+        </div>
+
+        <!-- agendamento -->
+        <div class="booking">
+          <div class="booking__glow" aria-hidden="true"></div>
+          <div class="booking__inner">
+            <div class="booking__text">
+              <span class="pill pill--dark">EiBarber</span>
+              <h3>Marque seu horário online</h3>
+              <p>Escolhe o serviço, o dia e confirma. Rápido, sem fila e sem ligação.</p>
+            </div>
+            <div class="booking__actions">
+              <a href="https://eibarber.com.br/" class="btn btn--gold btn--block" target="_blank" rel="noopener noreferrer">
+                Agendar agora
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a href="https://wa.me/message/AIS3YHUNLGE2I1" class="btn btn--whatsapp btn--block" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Fale conosco
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- manda pro insta no lugar da galeria -->
+    <section class="insta-strip">
+      <div class="container insta-strip__inner">
+        <div class="insta-strip__text">
+          <span class="section-head__eyebrow">Redes sociais</span>
+          <h2>Veja nossos trabalhos</h2>
+          <p>Fotos, cortes e bastidores estão no Instagram. Dá uma olhada lá.</p>
+        </div>
+        <a href="https://www.instagram.com/jb.barber0/" class="btn btn--outline-gold" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @jb.barber0
+        </a>
+      </div>
+    </section>
+
+    <!-- contato e redes -->
+    <section class="contact" id="contato">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-head__eyebrow">Fique por dentro</span>
+          <h2>Contato</h2>
+          <p>Barbeiro · Hair Cut. Sempre caminhando com Deus em primeiro lugar.</p>
+        </header>
+
+        <div class="social-grid">
+          <a href="https://www.instagram.com/jb.barber0/" class="social-card" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            <span>Instagram</span>
+            <small>@jb.barber0</small>
+          </a>
+
+          <a href="https://linktr.ee/jb.barber" class="social-card" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.973 10.034L22.122 1.885a2.857 2.857 0 10-4.041-4.041L9.932 5.993 2.878 0 0 2.878l5.993 7.054L1.885 14.05a2.857 2.857 0 104.041 4.041l7.149-7.149 7.054 5.993L24 15.122l-7.054-5.993-2.973 2.905z"/></svg>
+            <span>Linktree</span>
+            <small>linktr.ee/jb.barber</small>
+          </a>
+
+          <a href="https://t.me/JBbarbeiro" class="social-card" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+            <span>Telegram</span>
+            <small>@JBbarbeiro</small>
+          </a>
+
+          <a href="https://wa.me/message/AIS3YHUNLGE2I1" class="social-card social-card--whatsapp" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            <span>WhatsApp</span>
+            <small>Fale conosco</small>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 JB Barber</p>
+      <span class="footer__tagline">Elevando Autoestima</span>
+      <a href="#topo">Topo</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

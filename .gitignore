@@ -1,0 +1,15 @@
+# windows
+Thumbs.db
+Desktop.ini
+
+# mac
+.DS_Store
+
+# editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# logs
+*.log
